@@ -1,17 +1,118 @@
 {
-  "version": 1,
-  "updated": "2026-12-30T08:30:00Z",
-  "categories": [
-    {"id": "nuclear", "name": "Nuclear (Cernavodă)"},
-    {"id": "hydro", "name": "Hydro, drought, Danube level"},
-    {"id": "renewables", "name": "Wind and solar"},
-    {"id": "fuels", "name": "Gas and coal"},
-    {"id": "faults", "name": "Power plant and grid faults"},
-    {"id": "neighbours", "name": "Neighbouring markets, import and export"},
-    {"id": "security", "name": "War, security and defence"},
-    {"id": "policy", "name": "Politics, regulation and taxes"},
-    {"id": "demand", "name": "Demand: cold, heat, industry, data centres"},
-    {"id": "co2", "name": "CO₂ prices"}
-  ],
-  "days": []
+ "version": 1,
+ "updated": "2026-12-30T09:15:00Z",
+ "categories": [
+  {
+   "id": "nuclear",
+   "name": "Nuclear (Cernavodă)"
+  },
+  {
+   "id": "hydro",
+   "name": "Hydro, drought, Danube level"
+  },
+  {
+   "id": "renewables",
+   "name": "Wind and solar"
+  },
+  {
+   "id": "fuels",
+   "name": "Gas and coal"
+  },
+  {
+   "id": "faults",
+   "name": "Power plant and grid faults"
+  },
+  {
+   "id": "neighbours",
+   "name": "Neighbouring markets, import and export"
+  },
+  {
+   "id": "security",
+   "name": "War, security and defence"
+  },
+  {
+   "id": "policy",
+   "name": "Politics, regulation and taxes"
+  },
+  {
+   "id": "demand",
+   "name": "Demand: cold, heat, industry, data centres"
+  },
+  {
+   "id": "co2",
+   "name": "CO₂ prices"
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "title": "România, printre cele mai ieftine piețe de energie de Crăciun: prețul spot a coborât la 137 de euro/MWh",
+     "url": "https://www.sfin.ro/pretul-energiei-romania/",
+     "source": "sfin.ro",
+     "published": "25 Dec 2026",
+     "lang": "ro",
+     "category": "demand",
+     "confidence": "Confirmed",
+     "summary": "De Crăciun, curentul pe bursă a fost cu aproximativ 30% mai ieftin decât în ajun. România a ajuns chiar să exporte spre Bulgaria.",
+     "why": "Articolul pune scăderea pe seama consumului mic de sărbători și a vântului, care a produs în jur de 1.100–1.200 MW."
+    },
+    {
+     "title": "Ministerul Energiei: fără risc de blackout de Crăciun, consumul va ajunge la cel mult 6.450 MW",
+     "url": "https://stiriletransilvaniei.eu/2026/12/23/ministerul-energiei-fara-risc-de-blackout-de-craciun-consumul-va-ajunge-la-cel-mult-6-450-mw/",
+     "source": "Știrile Transilvaniei",
+     "published": "23 Dec 2026",
+     "lang": "ro",
+     "category": "renewables",
+     "confidence": "Likely",
+     "summary": "Cu două zile înainte de Crăciun, autoritățile anunțau vânt mai puternic, debit mai mare pe Dunăre și un consum în scădere.",
+     "why": "Mai multă energie eoliană și hidro, cu cerere mai mică, trage de obicei prețul în jos. Prognoza a apărut înaintea ieftinirii."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "title": "Energia pe bursă a fost cu 14% mai scumpă decât într-o săptămână fără niciun reactor la Cernavodă",
+     "url": "https://newscenter.ro/actualitate-stiri-exacte/energia-pe-bursa-a-fost-cu-14-mai-scumpa-decat-intr-o-saptamana-fara-niciun-reactor-la-cernavoda/",
+     "source": "NewsCenter.ro",
+     "published": "7 Dec 2026",
+     "lang": "ro",
+     "category": "renewables",
+     "confidence": "Likely",
+     "summary": "Între 30 noiembrie și 3 decembrie, producția eoliană a coborât de la 58 la 19 GWh, iar consumul a urcat de la 158 la circa 188 GWh. România a trecut de la export la import.",
+     "why": "Vânt puțin și consum mare în aceeași zi înseamnă centrale mai scumpe și importuri. Autorii spun însă că niciun factor nu explică singur vârful de preț."
+    },
+    {
+     "title": "România este cea mai scumpă piață de energie din UE în decembrie 2026",
+     "url": "https://newsbv.ro/romania-cea-mai-scumpa-piata-energie-ue/",
+     "source": "News Brașov",
+     "published": "28 Dec 2026",
+     "lang": "ro",
+     "category": "neighbours",
+     "confidence": "Possible",
+     "summary": "Analiza leagă prețurile mari din decembrie de gazul scump, de aglomerarea liniei Grecia–Bulgaria și de bateriile din Bulgaria, care se încarcă acum noaptea.",
+     "why": "Explică nivelul ridicat al întregii luni în regiune, nu neapărat vârful din 3 decembrie."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "items": [
+    {
+     "title": "Unitatea 2 a centralei nucleare de la Cernavodă va fi sincronizată miercuri la Sistemul Energetic Național / Specialiștii intervin la Unitatea 1 pentru remedirea unei defecțiuni",
+     "url": "https://www.g4media.ro/unitatea-2-a-centralei-nucleare-de-la-cernavoda-va-fi-sincronizata-miercuri-la-sistemul-energetic-national-specialistii-intervin-la-unitatea-1-pentru-remedirea-unei-defectiuni.html",
+     "source": "G4Media",
+     "published": "10 Nov 2026",
+     "lang": "ro",
+     "category": "nuclear",
+     "confidence": "Likely",
+     "summary": "Nuclearelectrica anunța reconectarea Unității 2 pe 11 noiembrie și puterea nominală pe 12 noiembrie. Unitatea 1 rămânea oprită pentru reparații.",
+     "why": "Un reactor repornit aduce multă energie ieftină în sistem, ceea ce apasă de obicei prețul în jos."
+    }
+   ]
+  }
+ ]
 }

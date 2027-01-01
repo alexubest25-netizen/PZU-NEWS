@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T09:15:00Z",
+ "updated": "2027-01-01T08:15:01Z",
  "categories": [
   {
    "id": "nuclear",
@@ -44,6 +44,92 @@
   }
  ],
  "days": [
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "title": "România are suficiente resurse pentru consumul de energie electrică de Anul Nou",
+     "url": "https://business24.ro/energie-electrica/romania-resurse-energie-electrica-consum-an-nou-1680226",
+     "source": "Business24",
+     "published": "29 Dec 2026",
+     "lang": "ro",
+     "category": "demand",
+     "confidence": "Likely",
+     "summary": "Autoritățile estimau pentru 1 ianuarie un vârf de consum de 6.200 MW, față de 7.550 MW pe 31 decembrie. Vremea se încălzea, iar rezervele din lacuri crescuseră.",
+     "why": "Consumul mic de Anul Nou și vremea mai blândă trag de obicei prețul în jos. Articolul nu face el însuși legătura cu prețul acestei zile."
+    },
+    {
+     "title": "Намаление с 53.79 %: Енергийната борса затвори при цена за базова енергия от 59.20 EUR/MWh с ден за доставка 1 януари 2027 г.",
+     "url": "https://3e-news.net/bg/a/view/75757/namalenie-s-53-79-energijnata-borsa-zatvori-pri-cena-za-bazova-energija-ot-59-20-eur-m-wh-s-den-za-dostavka-1-januari-2027-g",
+     "source": "3e-news.net",
+     "published": "31 Dec 2026",
+     "lang": "bg",
+     "category": "neighbours",
+     "confidence": "Possible",
+     "summary": "За 1 януари токът на българската борса поевтиня с повече от половината спрямо предишния ден, до 59,20 евро/MWh.",
+     "why": "Пазарите на България и Румъния са свързани, затова евтин ток у съседа може да свали и румънската цена. Статията не посочва причина за спада."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "title": "Energia electrică s-a scumpit pe piața spot din România și în decembrie, preț dublu față de acum un an. Prețul pe întregul an 2026, cu peste 50% mai mare față de 2025",
+     "url": "https://www.economica.net/energia-electrica-s-a-scumpit-pe-piata-spot-din-romania-si-in-decembrie-pret-dublu-fata-de-acum-un-an-pretul-pe-intregul-an-2026-cu-peste-50-mai-mare-fata-de-2025_1009670.html",
+     "source": "Economica.net",
+     "published": "31 Dec 2026",
+     "lang": "ro",
+     "category": "demand",
+     "confidence": "Likely",
+     "summary": "Decembrie a fost o lună scumpă, dar spre final consumul a scăzut odată cu sărbătorile și cu vremea mai blândă. În mai multe perioade a bătut și vântul destul de bine.",
+     "why": "Articolul spune că fără aceste condiții media lunii ar fi fost probabil mai mare. Vorbește despre finalul lunii în general, nu anume despre 31 decembrie."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "title": "Serbia, Greece and Romania clear above €200 as hydro and wind output slumps",
+     "url": "https://serbia-energy.eu/serbia-greece-and-romania-clear-above-e200-as-hydro-and-wind-output-slumps/",
+     "source": "Serbia Energy",
+     "published": "28 Dec 2026",
+     "lang": "en",
+     "category": "renewables",
+     "confidence": "Confirmed",
+     "summary": "Romanian wind output sank from about 2,700 MW early in the previous week to roughly 215 MW on Sunday. Hydro in the region also dropped, while Monday's demand was set to rise by about 2,000 MW.",
+     "why": "The article ties Monday's higher prices in the region to weak wind and hydro. Full power lines kept cheaper electricity from Hungary from easing prices further south."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "title": "Christmas took a third off Serbian power, but not the floor beneath it",
+     "url": "https://serbia-energy.eu/christmas-took-a-third-off-serbian-power-but-not-the-floor-beneath-it/",
+     "source": "Serbia Energy",
+     "published": "28 Dec 2026",
+     "lang": "en",
+     "category": "demand",
+     "confidence": "Likely",
+     "summary": "Power was much cheaper over the Christmas weekend. Wind and low holiday demand pushed German night-time prices close to zero, and Hungary averaged about €90/MWh on 26 December.",
+     "why": "Romania cleared at almost the same price as Hungary that day, so the same holiday effect probably reached it. The article itself is mainly about Serbia."
+    },
+    {
+     "title": "Ново понижение на цените сред европейските електроенергийни борси за събота 26 декември",
+     "url": "https://3e-news.net/bg/a/view/75659/novo-ponijenie-na-cenite-sred-evropejskite-elektroenergijni-borsi-za-sybota-26-dekemvri",
+     "source": "3e-news.net",
+     "published": "25 Dec 2026",
+     "lang": "bg",
+     "category": "neighbours",
+     "confidence": "Possible",
+     "summary": "За 26 декември цените на борсите в Румъния, Унгария и Гърция се изравниха на около 90 евро/MWh, а в Германия бяха още по-ниски.",
+     "why": "Почти еднаквите цени подсказват, че спадът е общ за региона, а не само румънски. Статията не посочва причина."
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "items": [

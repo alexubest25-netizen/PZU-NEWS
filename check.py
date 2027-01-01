@@ -19,6 +19,8 @@ for d in news["days"]:
     seen.add(d["date"])
     if not 1 <= len(d["items"]) <= 4: bad.append(f"{d['date']}: 1 to 4 stories, not {len(d['items'])}")
     if len({i.get("url") for i in d["items"]}) < len(d["items"]): bad.append(f"{d['date']}: the same link twice")
+    rank = [("Confirmed", "Likely", "Possible").index(i["confidence"]) for i in d["items"] if i.get("confidence") in ("Confirmed", "Likely", "Possible")]
+    if rank != sorted(rank): bad.append(f"{d['date']}: wrong order, put Confirmed first, then Likely, then Possible")
     for i in d["items"]:
         for k in ("title", "url", "source", "published", "lang", "category", "confidence", "summary", "why"):
             if not isinstance(i.get(k), str) or not i[k].strip(): bad.append(f"{d['date']}: '{k}' is missing")

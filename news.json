@@ -56,7 +56,8 @@
      "category": "demand",
      "confidence": "Likely",
      "summary": "Autoritățile estimau pentru 1 ianuarie un vârf de consum de 6.200 MW, față de 7.550 MW pe 31 decembrie. Vremea se încălzea, iar rezervele din lacuri crescuseră.",
-     "why": "Consumul mic de Anul Nou și vremea mai blândă trag de obicei prețul în jos. Articolul nu face el însuși legătura cu prețul acestei zile."
+     "why": "Consumul mic de Anul Nou și vremea mai blândă trag de obicei prețul în jos. Articolul nu face el însuși legătura cu prețul acestei zile.",
+     "added": "2027-01-01"
     },
     {
      "title": "Scădere de 53,79%: bursa de energie din Bulgaria a închis la 59,20 euro/MWh pentru livrare pe 1 ianuarie 2027",
@@ -67,7 +68,8 @@
      "category": "neighbours",
      "confidence": "Possible",
      "summary": "Pentru 1 ianuarie, curentul pe bursa bulgară s-a ieftinit cu mai mult de jumătate față de ziua precedentă, până la 59,20 euro/MWh.",
-     "why": "Piețele din Bulgaria și România sunt legate, așa că un curent ieftin la vecini poate coborî și prețul românesc. Articolul nu dă o cauză pentru scădere."
+     "why": "Piețele din Bulgaria și România sunt legate, așa că un curent ieftin la vecini poate coborî și prețul românesc. Articolul nu dă o cauză pentru scădere.",
+     "added": "2027-01-01"
     }
    ]
   },
@@ -83,7 +85,8 @@
      "category": "demand",
      "confidence": "Likely",
      "summary": "Decembrie a fost o lună scumpă, dar spre final consumul a scăzut odată cu sărbătorile și cu vremea mai blândă. În mai multe perioade a bătut și vântul destul de bine.",
-     "why": "Articolul spune că fără aceste condiții media lunii ar fi fost probabil mai mare. Vorbește despre finalul lunii în general, nu anume despre 31 decembrie."
+     "why": "Articolul spune că fără aceste condiții media lunii ar fi fost probabil mai mare. Vorbește despre finalul lunii în general, nu anume despre 31 decembrie.",
+     "added": "2027-01-01"
     }
    ]
   },
@@ -99,7 +102,8 @@
      "category": "renewables",
      "confidence": "Confirmed",
      "summary": "Romanian wind output sank from about 2,700 MW early in the previous week to roughly 215 MW on Sunday. Hydro in the region also dropped, while Monday's demand was set to rise by about 2,000 MW.",
-     "why": "The article ties Monday's higher prices in the region to weak wind and hydro. Full power lines kept cheaper electricity from Hungary from easing prices further south."
+     "why": "The article ties Monday's higher prices in the region to weak wind and hydro. Full power lines kept cheaper electricity from Hungary from easing prices further south.",
+     "added": "2027-01-01"
     }
    ]
   },
@@ -115,7 +119,8 @@
      "category": "demand",
      "confidence": "Likely",
      "summary": "Power was much cheaper over the Christmas weekend. Wind and low holiday demand pushed German night-time prices close to zero, and Hungary averaged about €90/MWh on 26 December.",
-     "why": "Romania cleared at almost the same price as Hungary that day, so the same holiday effect probably reached it. The article itself is mainly about Serbia."
+     "why": "Romania cleared at almost the same price as Hungary that day, so the same holiday effect probably reached it. The article itself is mainly about Serbia.",
+     "added": "2027-01-01"
     },
     {
      "title": "Prețuri din nou mai mici pe bursele europene de energie pentru sâmbătă, 26 decembrie",
@@ -126,7 +131,8 @@
      "category": "neighbours",
      "confidence": "Possible",
      "summary": "Pentru 26 decembrie, prețurile de pe bursele din România, Ungaria și Grecia au ajuns aproape egale, în jur de 90 euro/MWh, iar în Germania au fost și mai mici.",
-     "why": "Prețurile aproape identice sugerează că scăderea a fost în toată regiunea, nu doar în România. Articolul nu dă o cauză."
+     "why": "Prețurile aproape identice sugerează că scăderea a fost în toată regiunea, nu doar în România. Articolul nu dă o cauză.",
+     "added": "2027-01-01"
     }
    ]
   },
@@ -142,7 +148,8 @@
      "category": "demand",
      "confidence": "Confirmed",
      "summary": "De Crăciun, curentul pe bursă a fost cu aproximativ 30% mai ieftin decât în ajun. România a ajuns chiar să exporte spre Bulgaria.",
-     "why": "Articolul pune scăderea pe seama consumului mic de sărbători și a vântului, care a produs în jur de 1.100–1.200 MW."
+     "why": "Articolul pune scăderea pe seama consumului mic de sărbători și a vântului, care a produs în jur de 1.100–1.200 MW.",
+     "added": "2026-12-30"
     },
     {
      "title": "Ministerul Energiei: fără risc de blackout de Crăciun, consumul va ajunge la cel mult 6.450 MW",
@@ -153,7 +160,8 @@
      "category": "renewables",
      "confidence": "Likely",
      "summary": "Cu două zile înainte de Crăciun, autoritățile anunțau vânt mai puternic, debit mai mare pe Dunăre și un consum în scădere.",
-     "why": "Mai multă energie eoliană și hidro, cu cerere mai mică, trage de obicei prețul în jos. Prognoza a apărut înaintea ieftinirii."
+     "why": "Mai multă energie eoliană și hidro, cu cerere mai mică, trage de obicei prețul în jos. Prognoza a apărut înaintea ieftinirii.",
+     "added": "2026-12-30"
     }
    ]
   },
@@ -169,7 +177,8 @@
      "category": "renewables",
      "confidence": "Likely",
      "summary": "Între 30 noiembrie și 3 decembrie, producția eoliană a coborât de la 58 la 19 GWh, iar consumul a urcat de la 158 la circa 188 GWh. România a trecut de la export la import.",
-     "why": "Vânt puțin și consum mare în aceeași zi înseamnă centrale mai scumpe și importuri. Autorii spun însă că niciun factor nu explică singur vârful de preț."
+     "why": "Vânt puțin și consum mare în aceeași zi înseamnă centrale mai scumpe și importuri. Autorii spun însă că niciun factor nu explică singur vârful de preț.",
+     "added": "2026-12-30"
     },
     {
      "title": "România este cea mai scumpă piață de energie din UE în decembrie 2026",
@@ -180,7 +189,8 @@
      "category": "neighbours",
      "confidence": "Possible",
      "summary": "Analiza leagă prețurile mari din decembrie de gazul scump, de aglomerarea liniei Grecia–Bulgaria și de bateriile din Bulgaria, care se încarcă acum noaptea.",
-     "why": "Explică nivelul ridicat al întregii luni în regiune, nu neapărat vârful din 3 decembrie."
+     "why": "Explică nivelul ridicat al întregii luni în regiune, nu neapărat vârful din 3 decembrie.",
+     "added": "2026-12-30"
     }
    ]
   }

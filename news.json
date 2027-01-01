@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T08:15:01Z",
+ "updated": "2027-01-01T08:18:46Z",
  "categories": [
   {
    "id": "nuclear",
@@ -59,15 +59,15 @@
      "why": "Consumul mic de Anul Nou și vremea mai blândă trag de obicei prețul în jos. Articolul nu face el însuși legătura cu prețul acestei zile."
     },
     {
-     "title": "Намаление с 53.79 %: Енергийната борса затвори при цена за базова енергия от 59.20 EUR/MWh с ден за доставка 1 януари 2027 г.",
+     "title": "Scădere de 53,79%: bursa de energie din Bulgaria a închis la 59,20 euro/MWh pentru livrare pe 1 ianuarie 2027",
      "url": "https://3e-news.net/bg/a/view/75757/namalenie-s-53-79-energijnata-borsa-zatvori-pri-cena-za-bazova-energija-ot-59-20-eur-m-wh-s-den-za-dostavka-1-januari-2027-g",
-     "source": "3e-news.net",
+     "source": "3e-news.net (tradus din bulgară)",
      "published": "31 Dec 2026",
-     "lang": "bg",
+     "lang": "ro",
      "category": "neighbours",
      "confidence": "Possible",
-     "summary": "За 1 януари токът на българската борса поевтиня с повече от половината спрямо предишния ден, до 59,20 евро/MWh.",
-     "why": "Пазарите на България и Румъния са свързани, затова евтин ток у съседа може да свали и румънската цена. Статията не посочва причина за спада."
+     "summary": "Pentru 1 ianuarie, curentul pe bursa bulgară s-a ieftinit cu mai mult de jumătate față de ziua precedentă, până la 59,20 euro/MWh.",
+     "why": "Piețele din Bulgaria și România sunt legate, așa că un curent ieftin la vecini poate coborî și prețul românesc. Articolul nu dă o cauză pentru scădere."
     }
    ]
   },
@@ -118,15 +118,15 @@
      "why": "Romania cleared at almost the same price as Hungary that day, so the same holiday effect probably reached it. The article itself is mainly about Serbia."
     },
     {
-     "title": "Ново понижение на цените сред европейските електроенергийни борси за събота 26 декември",
+     "title": "Prețuri din nou mai mici pe bursele europene de energie pentru sâmbătă, 26 decembrie",
      "url": "https://3e-news.net/bg/a/view/75659/novo-ponijenie-na-cenite-sred-evropejskite-elektroenergijni-borsi-za-sybota-26-dekemvri",
-     "source": "3e-news.net",
+     "source": "3e-news.net (tradus din bulgară)",
      "published": "25 Dec 2026",
-     "lang": "bg",
+     "lang": "ro",
      "category": "neighbours",
      "confidence": "Possible",
-     "summary": "За 26 декември цените на борсите в Румъния, Унгария и Гърция се изравниха на около 90 евро/MWh, а в Германия бяха още по-ниски.",
-     "why": "Почти еднаквите цени подсказват, че спадът е общ за региона, а не само румънски. Статията не посочва причина."
+     "summary": "Pentru 26 decembrie, prețurile de pe bursele din România, Ungaria și Grecia au ajuns aproape egale, în jur de 90 euro/MWh, iar în Germania au fost și mai mici.",
+     "why": "Prețurile aproape identice sugerează că scăderea a fost în toată regiunea, nu doar în România. Articolul nu dă o cauză."
     }
    ]
   },

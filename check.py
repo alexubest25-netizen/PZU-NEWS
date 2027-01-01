@@ -23,6 +23,8 @@ for d in news["days"]:
         for k in ("title", "url", "source", "published", "lang", "category", "confidence", "summary", "why"):
             if not isinstance(i.get(k), str) or not i[k].strip(): bad.append(f"{d['date']}: '{k}' is missing")
         if not re.match(r"https?://[^\s/]+\.[^\s/]+/", i.get("url", "")): bad.append(f"{d['date']}: bad link {i.get('url')}")
+        if i.get("lang") not in ("ro", "en"): bad.append(f"{d['date']}: the text must be Romanian or English, not {i.get('lang')}")
+        if re.search(r"[\u0370-\u052F\u0150\u0151\u0170\u0171]", " ".join(str(i.get(k)) for k in ("title", "source", "summary", "why"))): bad.append(f"{d['date']}: not translated: {i.get('title')}")
         if i.get("category") not in cats: bad.append(f"{d['date']}: unknown category {i.get('category')}")
         if i.get("confidence") not in ("Confirmed", "Likely", "Possible"): bad.append(f"{d['date']}: unknown confidence {i.get('confidence')}")
         if len(i.get("summary", "")) > 320 or len(i.get("why", "")) > 320: bad.append(f"{d['date']}: text over 320 characters")
